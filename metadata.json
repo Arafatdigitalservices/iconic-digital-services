@@ -1,0 +1,8 @@
+{
+  "name": "Iconic Digital Services",
+  "description": "Digital technology agency in Sreemangal, Bangladesh delivering modern websites, AI-powered solutions, e-commerce, digital marketing, and creative services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
